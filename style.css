@@ -119,7 +119,7 @@ nav .right a:last-child{
 .skills-section h2{
     text-align: center;
     font-size: 35px;
-    color:white
+    color:white;
 }
 .skills-section .text{
     text-align: center;
@@ -130,7 +130,7 @@ nav .right a:last-child{
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    color: white;
+    color: black;
 }
 
 .skills-section .cells .cell{
@@ -142,14 +142,19 @@ nav .right a:last-child{
     border: 1px solid lightgray;
     margin: 10px;
     border-radius: 5px;
+    background-color: white;
 }
 
 .skills-section .cells .cell img{
     width: 20px;
     margin: 8px;
     object-fit: contain;
-    height: 20px;
+    height: 30px;
     border-radius: 2px;
+}
+
+.project-section{
+    text-color:white;
 }
 
 
